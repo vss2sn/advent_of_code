@@ -9,3 +9,4 @@ This folder contains solutions to each of the problems in Advent of Code 2026 in
 |Puzzle|C++ Solutions|Input|Sample Input|Puzzle page with solutions|
 |:---:|:---:|:---:|:---:|:---:|
 | <nobr> [Day 1: Dusty Shed](https://adventofcode.com/2026/day/1) </nobr> | <nobr> [Part 1](/2026/cpp/day_01a.cpp) [Part 2](/2026/cpp/day_01b.cpp) </nobr> | </nobr> [Link](/2026/input/day_01_input) </nobr> | </nobr> [Link](/2026/sample_input/day_01_sample_input) </nobr> | </nobr> [Link](/2026/puzzles/day_01_puzzle) </nobr> |
+| <nobr> [Day 2: Fulminating Farmland](https://adventofcode.com/2026/day/2) </nobr> | <nobr> [Part 1](/2026/cpp/day_02a.cpp) [Part 2](/2026/cpp/day_02b.cpp) </nobr> | </nobr> [Link](/2026/input/day_02_input) </nobr> | </nobr> [Link](/2026/sample_input/day_02_sample_input) </nobr> | </nobr> [Link](/2026/puzzles/day_02_puzzle) </nobr> |
